@@ -1,0 +1,9 @@
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\bin\Debug\Datos.dll
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\bin\Debug\Datos.pdb
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\bin\Debug\Entidades.dll
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\bin\Debug\Entidades.pdb
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\obj\Debug\Datos.dll
+C:\Users\valentin\Desktop\TPINT_GRUPO_4_PR3_V6\TPINT_GRUPO_4_PR3\Datos\obj\Debug\Datos.pdb
